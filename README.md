@@ -1,19 +1,22 @@
+# Clicked Game
 
-## Clicked Game - мой публичный проект который был создан для зачета в колледже
+A Flutter clicker game I built for a college assignment.
 
-# ⭐️ Обширный функционал:
+## Features
 
-Создайте свой профиль, выбрав аватарку и логин;  
-Система локаций и обновлениеих в зависимости от уровня;  
-Автокликер с возможностью прокачать его;  
-Магазин - имеет 4 функции, которые позволят игроку быстрее пройти игру;  
-Настройки - управляйте музыкой, звуками и аккаунтом;  
+- Create a profile with a username and avatar.
+- Unlock new locations as you level up.
+- Use and upgrade the auto-clicker.
+- Speed up your progress with four options in the shop.
+- Manage your profile, music, and sound effects in the settings.
 
-## 📦 Установка
+## Getting started
 
-Откройте Vs Code или другой редактор;  
-В консоли напишите : `git clone https://github.com/nafanych/clicker-game.git`;  
-После успешной загрузки пропишите в консоль : `cd clicked-game`;  
-Установите зависимости (так-же напишите в консоль) : `flutter pub get`;  
+Install the Flutter SDK, then run:
 
-И запустите проект! : `flutter run`
+```bash
+git clone https://github.com/nafanych/clicker-game.git
+cd clicker-game
+flutter pub get
+flutter run
+```
